@@ -1,0 +1,46 @@
+name: 🤝 公益服免费适配申请
+description: 经典传奇3公益服服主申请无偿接入重制版客户端
+title: "[公益服适配] "
+labels: ["public-server", "cooperation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        传奇3 重制版对经典怀旧公益服提供**全程无偿客户端适配与技术协助**。
+        您也可以直接加入 [Discord 频道](https://discord.gg/N2AdmjzYf) 或发送邮件至 `lmang5386@gmail.com` 联系我们。
+  - type: input
+    id: server_name
+    attributes:
+      label: 服务器名称与 GM 称呼
+      placeholder: 例如：某某怀旧传三（某某GM）
+    validations:
+      required: true
+  - type: dropdown
+    id: plugin_version
+    attributes:
+      label: 服务器插件版本
+      options:
+        - DD145 插件
+        - 王者插件
+        - 地狱星相关插件
+        - 其他 1.45 系列插件（请在下方说明）
+    validations:
+      required: true
+  - type: dropdown
+    id: client_base
+    attributes:
+      label: 客户端魔法与版本体系
+      options:
+        - 经典 1.45 客户端
+        - 13魔法客户端
+        - 16魔法客户端
+        - 其他魔改版本（请在下方说明）
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 服务器简介与特色说明
+      description: 简述开服性质（是否公益服）、特色设定、玩家规模及方便联系的方式（如 Discord 昵称或邮箱）。
+    validations:
+      required: true

@@ -1,0 +1,51 @@
+name: 🐛 玩家体验与 BUG 反馈
+description: 反馈游戏画面、操作手感、战斗技能、大补帖或兼容性问题
+title: "[BUG] "
+labels: ["bug", "feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前建议先在 [Discord 频道](https://discord.gg/N2AdmjzYf) 或 [更新日志](https://github.com/goodgod-git/mir3-remake/blob/main/CHANGELOG.md) 确认最新客户端版本是否已修复。
+  - type: input
+    id: version
+    attributes:
+      label: 客户端版本号
+      description: 可在登录界面或官网下载页查看当前版本
+      placeholder: 例如：v1.0.19
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 操作系统
+      options:
+        - Windows 11 (64位)
+        - Windows 10 (64位)
+        - Windows 7 (64位)
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: server
+    attributes:
+      label: 所在公益服与画质模式
+      placeholder: 例如：怀念传三 / 高清重制 / 2K 窗口化
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤
+      description: 请尽量写清发生时的地图、职业、技能或具体操作，方便快速定位。
+      placeholder: |
+        1. 进入某地图或执行某操作...
+        2. 预期表现：...
+        3. 实际表现：...
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 截图或录屏（可选）
+      description: 可直接将游戏截图拖入此处，能大幅加快排查速度。
