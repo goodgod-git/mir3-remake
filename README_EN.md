@@ -25,7 +25,7 @@ Compatible with **DD145**, **King (王者)**, and **Hellstar (地狱星)** serve
 
 > **About This Repository**: `Mir3 ReMake` is a **closed-source** client rewrite. This repository hosts **engineering write-ups, architecture analyses, HD vs. Classic visual comparisons, server compatibility tracking, and synchronized release notes** — no proprietary source code or copyrighted original game assets are distributed here.
 >
-> - **Official Website & Downloads**: [https://cq3remake.app](https://cq3remake.app) (Latest Release: <!-- LATEST_VERSION_TEXT_EN:START -->`v1.0.24` (2026-12-16)<!-- LATEST_VERSION_TEXT_EN:END -->)
+> - **Official Website & Downloads**: [https://cq3remake.app](https://cq3remake.app) (Latest Release: <!-- LATEST_VERSION_TEXT_EN:START -->`v1.0.24` (2026-12-17)<!-- LATEST_VERSION_TEXT_EN:END -->)
 > - **Discord Community**: [https://discord.gg/N2AdmjzYf](https://discord.gg/N2AdmjzYf)
 > - **Contact**: `lmang5386@gmail.com`
 
