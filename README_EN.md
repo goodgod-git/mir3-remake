@@ -14,7 +14,7 @@ Compatible with **DD145**, **King (王者)**, and **Hellstar (地狱星)** serve
   <a href="https://cq3remake.app"><img src="https://img.shields.io/badge/Official_Website-cq3remake.app-d9b76a?style=for-the-badge&logo=googlechrome&logoColor=11130e" alt="Official Website"></a>
   <a href="https://cq3remake.app/download"><img src="https://img.shields.io/badge/Download-Windows_x64-2e7d52?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a>
   <a href="https://discord.gg/N2AdmjzYf"><img src="https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <!-- LATEST_VERSION_BADGE:START --><a href="https://cq3remake.app/download"><img src="https://img.shields.io/badge/Latest_Release-v1.0.28-d9b76a?style=for-the-badge" alt="Latest Release v1.0.28"></a><!-- LATEST_VERSION_BADGE:END -->
+  <!-- LATEST_VERSION_BADGE:START --><a href="https://cq3remake.app/download"><img src="https://img.shields.io/badge/Latest_Release-v1.0.29-d9b76a?style=for-the-badge" alt="Latest Release v1.0.29"></a><!-- LATEST_VERSION_BADGE:END -->
 </p>
 
 [简体中文](README.md) · **English** · [Changelog](CHANGELOG.md) · [Compatibility Matrix](COMPATIBILITY.md) · [Roadmap](ROADMAP.md)
@@ -25,7 +25,7 @@ Compatible with **DD145**, **King (王者)**, and **Hellstar (地狱星)** serve
 
 > **About This Repository**: `Mir3 ReMake` is a **closed-source** client rewrite. This repository hosts **engineering write-ups, architecture analyses, HD vs. Classic visual comparisons, server compatibility tracking, and synchronized release notes** — no proprietary source code or copyrighted original game assets are distributed here.
 >
-> - **Official Website & Downloads**: [https://cq3remake.app](https://cq3remake.app) (Latest Release: <!-- LATEST_VERSION_TEXT_EN:START -->`v1.0.28` (2026-12-24)<!-- LATEST_VERSION_TEXT_EN:END -->)
+> - **Official Website & Downloads**: [https://cq3remake.app](https://cq3remake.app) (Latest Release: <!-- LATEST_VERSION_TEXT_EN:START -->`v1.0.29` (2026-12-25)<!-- LATEST_VERSION_TEXT_EN:END -->)
 > - **Discord Community**: [https://discord.gg/N2AdmjzYf](https://discord.gg/N2AdmjzYf)
 > - **Contact**: `lmang5386@gmail.com`
 

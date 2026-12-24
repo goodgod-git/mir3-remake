@@ -14,7 +14,7 @@
   <a href="https://cq3remake.app"><img src="https://img.shields.io/badge/官方网站-cq3remake.app-d9b76a?style=for-the-badge&logo=googlechrome&logoColor=11130e" alt="官方网站 cq3remake.app"></a>
   <a href="https://cq3remake.app/download"><img src="https://img.shields.io/badge/下载客户端-Windows_x64-2e7d52?style=for-the-badge&logo=windows&logoColor=white" alt="下载客户端"></a>
   <a href="https://discord.gg/N2AdmjzYf"><img src="https://img.shields.io/badge/Discord-官方交流频道-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord 官方频道"></a>
-  <!-- LATEST_VERSION_BADGE:START --><a href="https://cq3remake.app/download"><img src="https://img.shields.io/badge/Latest_Release-v1.0.28-d9b76a?style=for-the-badge" alt="Latest Release v1.0.28"></a><!-- LATEST_VERSION_BADGE:END -->
+  <!-- LATEST_VERSION_BADGE:START --><a href="https://cq3remake.app/download"><img src="https://img.shields.io/badge/Latest_Release-v1.0.29-d9b76a?style=for-the-badge" alt="Latest Release v1.0.29"></a><!-- LATEST_VERSION_BADGE:END -->
 </p>
 
 <p>
@@ -32,7 +32,7 @@
 
 > **仓库说明**：`Mir3 ReMake` 客户端核心程序为**闭源项目**，本仓库不提供核心源码或原始游戏资源包。本仓库作为官方技术宣传与研究阵地，集中公开**项目架构分析、2D 经典网游现代化重制笔记、实机画质对比、公益服适配进展与同步版本日志**。
 >
-> - **官方网站与最新客户端下载**：[https://cq3remake.app](https://cq3remake.app)（当前最新正式版：<!-- LATEST_VERSION_TEXT:START -->`v1.0.28`（2026-12-24）<!-- LATEST_VERSION_TEXT:END -->）
+> - **官方网站与最新客户端下载**：[https://cq3remake.app](https://cq3remake.app)（当前最新正式版：<!-- LATEST_VERSION_TEXT:START -->`v1.0.29`（2026-12-25）<!-- LATEST_VERSION_TEXT:END -->）
 > - **Discord 官方交流频道**：[https://discord.gg/N2AdmjzYf](https://discord.gg/N2AdmjzYf)
 > - **联系邮箱 / 公益服对接**：`lmang5386@gmail.com`
 
