@@ -1,11 +1,17 @@
 # 版本更新日志（Changelog）
 
 > 本日志与官方网站 **[cq3remake.app/download](https://cq3remake.app/download)** 保持实时同步，仅记录面向玩家的玩法修复、画面提升与体验优化。
-> 当前最新正式版：**`v1.0.35`**（发布日期：2026-12-26） · [前往官网下载最新客户端](https://cq3remake.app/download) · [加入 Discord 频道](https://discord.gg/N2AdmjzYf)
+> 当前最新正式版：**`v1.0.36`**（发布日期：2026-12-27） · [前往官网下载最新客户端](https://cq3remake.app/download) · [加入 Discord 频道](https://discord.gg/N2AdmjzYf)
 
 ---
 
-## v1.0.35 `最新` — 2026-12-26
+## v1.0.36 `最新` — 2026-12-27
+
+**传奇3 重制客户端 v1.0.36** · 支持系统：Windows 7 / 10 / 11（64位）
+
+- 优化客户端与启动器在各版本 Windows 系统下的启动兼容性与组件加载稳定性
+
+## v1.0.35 — 2026-12-26
 
 **传奇3 重制客户端 v1.0.35** · 支持系统：Windows 7 / 10 / 11（64位）
 
